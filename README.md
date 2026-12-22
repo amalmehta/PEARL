@@ -15,7 +15,7 @@ PEARL (Rakelly, Zhou, Quillen, Finn & Levine, ICML 2019), the off-policy meta-RL
 - **Site:** [amalmehta.com/PEARL](https://amalmehta.com/PEARL/): writeup, demo, results
 - [Instructions](docs/INSTRUCTIONS.md): setup, tests, training, reproducing every figure
 - [System design](docs/SYSTEM-DESIGN.md): architecture, deviations from the authors' code, run budget, limits
-- [File structure](docs/FILE-STRUCTURE.md) · [Manual review](docs/MANUAL-REVIEW.md) · [Viz log](docs/VIZ-LOG.md) · [Prompt log](docs/PROMPTS.md)
+- [File structure](docs/FILE-STRUCTURE.md) · [Manual review](docs/MANUAL-REVIEW.md) · [Viz log](docs/VIZ-LOG.md)
 - Paper: [arXiv 1903.08254](https://arxiv.org/abs/1903.08254) · Authors' code: [katerakelly/oyster](https://github.com/katerakelly/oyster)
 
 ## How it was built
