@@ -2,7 +2,6 @@
 
 ```
 PEARL/
-├── PEARL.md                  the project spec: answers, definitions, deferred items, changelog
 ├── README.md                 one-glance overview: figures and links
 ├── Makefile                  setup / test / experiments / status / figures / export / site
 ├── pyproject.toml            pinned dependencies (torch 2.2.2, numpy 1.26.4, matplotlib 3.8.4)
@@ -41,7 +40,6 @@ PEARL/
 │   ├── SYSTEM-DESIGN.md      architecture, decisions, deviations, testing, limits
 │   ├── FILE-STRUCTURE.md     this file
 │   ├── MANUAL-REVIEW.md      checklist for what tests can't check
-│   ├── PROMPTS.md            every prompt given, per session, and what it led to
 │   └── VIZ-LOG.md            one entry per interactive graphic: what, why, how checked
 └── .github/workflows/        tests on push; publish site/ to Pages
 ```
